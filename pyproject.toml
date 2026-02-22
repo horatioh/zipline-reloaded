@@ -35,7 +35,6 @@ license = { file = "LICENSE" }
 requires-python = '>=3.7'
 dependencies = [
     'alembic >=0.7.7',
-    'bcolz-zipline >=1.2.6',
     'bottleneck >=1.0.0',
     'click >=4.0.0',
     'empyrical-reloaded >=0.5.7',
@@ -89,7 +88,7 @@ test = [
     'pytest-xdist >=2.5.0',
     'pytest-timeout >=1.4.2',
     'parameterized >=0.6.1',
-    'mock >=2.0.0p',
+    'mock >=2.0.0',
     'testfixtures >=4.1.2',
     'flake8 >=3.9.1',
     'matplotlib >=1.5.3',
